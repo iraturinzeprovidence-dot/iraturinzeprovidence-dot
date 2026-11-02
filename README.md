@@ -23,7 +23,8 @@
 
 ### Databases
 - SQL  
-- MySQL  
+- MySQL
+- Oracle  
 
 ### Development Tools & Environments
 - VS Code  
@@ -31,7 +32,8 @@
 - PyCharm  
 - Dev C++  
 - XAMPP  
-- phpMyAdmin  
+- phpMyAdmin
+- Netbean 
 
 ### Design & Other Tools
 - Figma  
@@ -39,7 +41,8 @@
 - GitHub  
 
 ### Operating System
-- Windows  
+- Windows
+- Linux
 
 ---
 
