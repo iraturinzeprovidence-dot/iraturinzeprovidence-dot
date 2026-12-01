@@ -68,7 +68,7 @@ I am a software developer with a strong foundation in web development and progra
 <table align="center">
   <tr>
     <td align="center" width="110">
-      <img src="https://api.iconify.design/mdi:database.svg?color=%234479A1" width="48" height="48" alt="SQL"/><br/>SQL
+      <img src="assets/sql.svg" width="48" height="48" alt="SQL"/><br/>SQL
     </td>
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/><br/>MySQL
@@ -96,10 +96,10 @@ I am a software developer with a strong foundation in web development and progra
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="Dev C++"/><br/>Dev C++
     </td>
     <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xampp/xampp-original.svg" width="48" height="48" alt="XAMPP"/><br/>XAMPP
+      <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" alt="XAMPP"/><br/>XAMPP
     </td>
     <td align="center" width="110">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phpmyadmin/phpmyadmin-original.svg" width="48" height="48" alt="phpMyAdmin"/><br/>phpMyAdmin
+      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="48" height="48" alt="phpMyAdmin"/><br/>phpMyAdmin
     </td>
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" width="48" height="48" alt="NetBeans"/><br/>NetBeans
