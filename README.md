@@ -45,19 +45,96 @@ I am a software developer with a strong foundation in web development and progra
 </table>
 
 ### Web Technologies
-HTML · CSS · Tailwind CSS · Bootstrap
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML"/><br/>HTML
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/><br/>CSS
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS"/><br/>Tailwind CSS
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap"/><br/>Bootstrap
+    </td>
+  </tr>
+</table>
 
 ### Databases
-SQL · MySQL · Oracle
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://api.iconify.design/mdi:database.svg?color=%234479A1" width="48" height="48" alt="SQL"/><br/>SQL
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL"/><br/>MySQL
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle"/><br/>Oracle
+    </td>
+  </tr>
+</table>
 
 ### Development Tools & Environments
-VS Code · Sublime Text · PyCharm · Dev C++ · XAMPP · phpMyAdmin · NetBeans
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/><br/>VS Code
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.simpleicons.org/sublimetext/FF9800" width="48" height="48" alt="Sublime Text"/><br/>Sublime Text
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" width="48" height="48" alt="PyCharm"/><br/>PyCharm
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="Dev C++"/><br/>Dev C++
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xampp/xampp-original.svg" width="48" height="48" alt="XAMPP"/><br/>XAMPP
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/phpmyadmin/phpmyadmin-original.svg" width="48" height="48" alt="phpMyAdmin"/><br/>phpMyAdmin
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" width="48" height="48" alt="NetBeans"/><br/>NetBeans
+    </td>
+  </tr>
+</table>
 
 ### Design & Version Control
-Figma · Git · GitHub
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma"/><br/>Figma
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git"/><br/>Git
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub"/><br/>GitHub
+    </td>
+  </tr>
+</table>
 
 ### Operating Systems
-Windows · Linux
+
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" width="48" height="48" alt="Windows"/><br/>Windows
+    </td>
+    <td align="center" width="110">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/><br/>Linux
+    </td>
+  </tr>
+</table>
 
 ---
 
